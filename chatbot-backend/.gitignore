@@ -1,0 +1,5 @@
+.env
+*.exe
+server
+talkflow-server.exe
+node_modules
